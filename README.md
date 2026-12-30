@@ -1,6 +1,6 @@
 # SPSC releases
 
-Server installers for SPSC (lobby + SMP + playit). Downloads live in [Releases](../../releases/latest).
+SPSC is a private school Minecraft server project (lobby + SMP + playit). This repo is only the download channel for its installers.
 
 ## Downloads
 
@@ -12,20 +12,11 @@ Server installers for SPSC (lobby + SMP + playit). Downloads live in [Releases](
 ## Install
 
 ### Windows
-1. Download `AscentServer-Setup.exe` from the latest release.
-2. Run the installer and follow the prompts.
+Run `AscentServer-Setup.exe` and follow the prompts.
 
 ### Termux
-1. Download `spsc-termux-installer.sh` from the latest release.
-2. Run:
-
 ```bash
 sh spsc-termux-installer.sh
 ```
 
 `aria2c -x16` is recommended for the download.
-
-## Notes
-
-- This repo is the download channel only — the server source stays private.
-- Check the release notes on each tag for changes and host-switch steps.
